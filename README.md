@@ -75,7 +75,6 @@ You will get the line: `<svg xmlns="http://www.w3.org/2000/svg" ...`
 | ![IconHeart](dist/icons/IconHeart.svg) | `IconHeart` |
 | ![IconHidden](dist/icons/IconHidden.svg) | `IconHidden` |
 | ![IconHtml](dist/icons/IconHtml.svg) | `IconHtml` |
-| ![IconIframe](dist/icons/IconIframe.svg) | `IconIframe` |
 | ![IconInstagram](dist/icons/IconInstagram.svg) | `IconInstagram` |
 | ![IconItalic](dist/icons/IconItalic.svg) | `IconItalic` |
 | ![IconLink](dist/icons/IconLink.svg) | `IconLink` |
